@@ -1,3 +1,3 @@
-:house: [Home \](Home)
+:house: [Home](Home)
   * linux
   * Windows
