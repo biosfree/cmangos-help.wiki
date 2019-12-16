@@ -1,3 +1,7 @@
 :house: [Home](Home)
-  * linux
-  * Windows
+  1. linux
+    * English
+    * Russian
+  2. Windows
+    * English
+    * Russian
