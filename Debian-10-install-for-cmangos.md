@@ -1,0 +1,1 @@
+Debian 10 install for cmangos
